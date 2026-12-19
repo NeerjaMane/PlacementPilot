@@ -18,6 +18,20 @@ PlacementPilot is a student placement and job application tracker. It brings stu
 - MongoDB and Mongoose for data storage.
 - JavaScript across client and server; Axios connects the browser to the API.
 
+## Application Architecture
+PlacementPilot follows a client-server architecture using the MERN stack.
+
+- **Frontend:** React provides the user interface, React Router manages navigation, and Axios handles API communication.
+- **Backend:** Express and Node.js handle HTTP requests, authentication, validation, and application business logic.
+- **Database:** MongoDB stores student accounts, academic profiles, opportunities, applications, and interview preparation tasks.
+- **Authentication:** JWT-based authentication and bcrypt password hashing protect student accounts.
+
+### Request Flow
+
+React Frontend → Axios API Client → Express Routes → Controllers → Services → Mongoose Models → MongoDB
+
+The backend returns the response through the API to the React frontend.
+
 ## Run it locally
 
 1. Install Node.js 20 or later and start MongoDB locally, or create a MongoDB Atlas connection string.
@@ -48,6 +62,26 @@ server/
     services/      # Database workflows and business rules
     validators/    # Zod request schemas
 ```
+## Screenshots
+### Dashboard
+<img width="1617" height="955" alt="Screenshot 2026-12-19 224953" src="https://github.com/user-attachments/assets/d95e79fe-45e3-42eb-ba41-1b3cca5891a6" />
+<img width="1622" height="961" alt="Screenshot 2026-12-19 225008" src="https://github.com/user-attachments/assets/34b08f71-8720-43a1-87d0-ddf143be262d" />
+<img width="1527" height="937" alt="image" src="https://github.com/user-attachments/assets/9ed113ba-6baf-4291-8e01-d60111fe7332" />
+
+### Student Profile
+<img width="1621" height="955" alt="Screenshot 2026-12-19 225031" src="https://github.com/user-attachments/assets/62837c0e-2554-495e-9168-fdf5a578889e" />
+<img width="1612" height="887" alt="Screenshot 2026-12-19 225038" src="https://github.com/user-attachments/assets/11cd0716-5be2-4d2f-8f91-ce752dccdb6e" />
+
+### Opportunities
+<img width="1626" height="951" alt="Screenshot 2026-12-19 225051" src="https://github.com/user-attachments/assets/1806ea62-8ef5-48be-be52-bbe78c7cafac" />
+<img width="1583" height="912" alt="Screenshot 2026-12-19 225103" src="https://github.com/user-attachments/assets/49890064-1f01-4a2c-a47f-21fe89d53713" />
+
+### Application Tracker
+<img width="1608" height="940" alt="Screenshot 2026-12-19 225119" src="https://github.com/user-attachments/assets/63954775-13ef-4d0e-aa9f-1f56a924233b" />
+
+### Interview Preparation
+<img width="1527" height="937" alt="Screenshot 2026-12-19 225129" src="https://github.com/user-attachments/assets/b6e2c741-a306-4152-8f53-5cf4933f3a03" />
+
 
 ## Main API routes
 
@@ -82,3 +116,29 @@ All `/api/v1` data routes require a signed-in student unless noted. Changes that
 - Student-owned API reads and writes are scoped to the authenticated user. Password hashes are excluded from normal user queries.
 - The eligibility checker compares profile data with the requirements provided for an opportunity. Results are guidance based on those saved values; incomplete data is shown explicitly.
 - Sample opportunities are fictional learning data. Run the seed command again safely; it adds missing samples without replacing existing records.
+
+## AI-Assisted Development Experience – CodeZero
+
+I used CodeZero with Codex as an AI-assisted development tool during the development of PlacementPilot.
+
+CodeZero helped accelerate development, organize implementation tasks, and review the project structure. I reviewed the generated implementation and tested the application locally.
+
+### Specific CodeZero Activities
+
+1. **Project Planning and Architecture:** Used CodeZero to prepare and review the implementation plan for the MERN application, including the frontend, backend, MVC structure, and database organization.
+
+2. **Project Scaffolding:** Used Codex through CodeZero to establish the React + Vite frontend, Express backend, environment configuration, shared API client, and initial health-check endpoint.
+
+3. **Feature Implementation:** Used AI-assisted development to implement the main application modules, including authentication, student profiles, job applications, eligibility checking, interview preparation, and dashboard functionality.
+
+4. **Code Review and Configuration Inspection:** Used CodeZero to inspect project configuration, environment requirements, API routes, and authentication-related implementation.
+
+5. **Project Readiness Verification:** Used AI-assisted inspection to review the project structure, dependencies, Git status, and local execution requirements.
+
+### Key Learnings
+
+- Learned how AI-assisted development can accelerate full-stack application development.
+- Understood the importance of reviewing generated code instead of blindly accepting it.
+- Practised debugging configuration and environment-related issues.
+- Verified application functionality through local testing.
+- Gained experience working with an AI coding agent as part of a software development workflow.
