@@ -142,3 +142,6 @@ CodeZero helped accelerate development, organize implementation tasks, and revie
 - Practised debugging configuration and environment-related issues.
 - Verified application functionality through local testing.
 - Gained experience working with an AI coding agent as part of a software development workflow.
+
+## Project Demo
+https://drive.google.com/drive/u/0/folders/1iqMouNn_gp_DduPKxdjcuc-uL7S3mGpM
